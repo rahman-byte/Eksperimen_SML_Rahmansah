@@ -1,0 +1,21 @@
+
+mlruns/
+mlflow.db
+mlartifacts/
+
+.venv/
+venv/
+env/
+.env
+
+__pycache__/
+
+
+# Artefak visualisasi
+*.png
+*.jpg
+
+
+*.pkl
+.DS_Store
+.ipynb_checkpoints/
